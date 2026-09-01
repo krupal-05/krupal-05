@@ -16,13 +16,11 @@ Building full-stack applications and learning through real-world projects.
 
 📚 **Library Management System** — React + Node.js + Express + MongoDB
 
-🚗 **Car Dealership Inventory System** — Full-stack inventory management
 
-📖 **CTC Library** — Library management application
 
 ### 📚 Currently Learning
 
-DSA • System Design • Advanced React
+ React • Node • Express • DSA •
 
 ### 🤝 Connect
 
