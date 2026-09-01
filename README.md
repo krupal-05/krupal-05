@@ -6,11 +6,11 @@ Building full-stack applications and learning through real-world projects.
 
 ### 🛠️ Tech Stack
 
-**Frontend:** React • JavaScript • HTML • CSS • Tailwind CSS
-**Backend:** Node.js • Express.js • REST API • JWT
-**Database:** MongoDB • SQL
-**Languages:** Java • JavaScript
-**Tools:** Git • GitHub • Postman
+####**Frontend:** React • JavaScript • HTML • CSS • Tailwind CSS
+####**Backend:** Node.js • Express.js • REST API • JWT
+####**Database:** MongoDB • SQL
+####**Languages:** Java • JavaScript
+####**Tools:** Git • GitHub • Postman
 
 ### 🚀 Featured Projects
 
