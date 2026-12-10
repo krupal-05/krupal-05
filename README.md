@@ -26,5 +26,5 @@ Building full-stack applications and learning through real-world projects.
 
 krupalchaudhari500@gmail.com
 
-### my Portfolio
+### My Portfolio
 https://github.com/krupal-05/Portfolio.git
